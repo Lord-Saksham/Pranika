@@ -1,0 +1,6 @@
+{
+  "name": "Eighteen · December 9",
+  "description": "A pastel 18th birthday keepsake celebrating favorite memories, photo moments, and heartfelt messages for December 9th.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
